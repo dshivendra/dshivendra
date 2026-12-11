@@ -638,11 +638,11 @@ I write about engineering problems I've implemented or explored across backend s
 
 | 🇮🇳 India | 🇬🇧 London | 🇺🇸 New York | 🇺🇸 San Francisco |
 |:---:|:---:|:---:|:---:|
-| **6:12 PM IST** | **12:42 PM** | **7:42 AM** | **4:42 AM** |
+| **11:51 AM IST** | **6:21 AM** | **1:21 AM** | **10:21 PM** |
 
 | 🇦🇪 Dubai | 🇸🇬 Singapore | 🇦🇺 Sydney |
 |:---:|:---:|:---:|
-| **4:42 PM GST** | **8:42 PM SGT** | **11:42 PM** |
+| **10:21 AM GST** | **2:21 PM SGT** | **5:21 PM** |
 
 <!-- GLOBAL-TIME:END -->
 
